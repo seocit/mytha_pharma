@@ -1,0 +1,82 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout>
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <!-- SECTION TITLE -->
+      <div class="text-center mb-14">
+        <p class="text-green-600 font-semibold uppercase text-sm">Contact Us</p>
+        <h1 class="text-3xl md:text-5xl font-extrabold text-gray-800 mt-2">Hubungi Mytha Pharma</h1>
+        <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Untuk efisiensi layanan, silakan hubungi kami melalui jalur yang paling sesuai dengan kebutuhan Anda.</p>
+      </div>
+
+      <!-- MAP / IMAGE -->
+      <div class="w-100 max-w-3xl mx-auto rounded-3xl overflow-hidden shadow-xl mb-16">
+        <img src="/images/maps.png" alt="Lokasi Mytha Pharma" class="w-100 h-auto object-contain" />
+      </div>
+
+      <!-- I. Informasi Kontak Utama -->
+      <div class="mb-16">
+        <h2 class="text-2xl font-bold text-gray-800 mb-6">I. Informasi Kontak Utama (Head Office)</h2>
+
+        <div class="bg-white rounded-3xl shadow-lg p-8 space-y-4">
+          <p><span class="font-semibold text-gray-800">Alamat Kantor & Pabrik:</span> Jl. Raya Palembang - Prabumulih No.KM. 32, Indralaya Indah, Kec. Indralaya, Kabupaten Ogan Ilir, Sumatera Selatan 30862.</p>
+
+          <p><span class="font-semibold text-gray-800">Telepon Utama:</span> <a href="tel:0711717151" class="text-green-700 hover:underline">0711-717151</a></p>
+
+          <p><span class="font-semibold text-gray-800">Email Umum:</span> <a href="mailto:mythapharma@co.id" class="text-green-700 hover:underline">mythapharma@co.id</a></p>
+
+          <p><span class="font-semibold text-gray-800">Jam Operasional:</span> Senin – Jumat, Pukul 08:00 – 17:00 WIB</p>
+        </div>
+      </div>
+
+      <!-- II. Kontak Per Departemen -->
+      <div class="mb-16">
+        <h2 class="text-2xl font-bold text-gray-800 mb-6">II. Kontak Departemen (By Division)</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- CARD 1 -->
+          <div class="bg-white rounded-2xl p-6 shadow transition hover:shadow-xl">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Dukungan Medis & Produk</h3>
+            <p class="text-sm text-gray-600 mb-2">Pertanyaan tentang dosis, komposisi, atau efek samping produk.</p>
+            <a href="mailto:medinfo@mythapharma.co.id" class="text-green-700 font-medium hover:underline"> medinfo@mythapharma.co.id </a>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="bg-white rounded-2xl p-6 shadow transition hover:shadow-xl">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Kemitraan Bisnis & Distribusi</h3>
+            <p class="text-sm text-gray-600 mb-2">Untuk kerjasama, B2B, atau menjadi distributor resmi.</p>
+            <a href="mailto:sales@mythapharma.co.id" class="text-green-700 font-medium hover:underline"> sales@mythapharma.co.id </a>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="bg-white rounded-2xl p-6 shadow transition hover:shadow-xl">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Karir & Rekrutmen</h3>
+            <p class="text-sm text-gray-600 mb-2">Informasi lowongan kerja, magang, atau rekrutmen.</p>
+            <a href="mailto:hrd@mythapharma.co.id" class="text-green-700 font-medium hover:underline"> hrd@mythapharma.co.id </a>
+          </div>
+
+          <!-- CARD 4 -->
+          <div class="bg-white rounded-2xl p-6 shadow transition hover:shadow-xl">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Riset & Pengembangan</h3>
+            <p class="text-sm text-gray-600 mb-2">Proposal kerjasama riset, pengembangan, atau uji klinis.</p>
+            <a href="mailto:research@mythapharma.co.id" class="text-green-700 font-medium hover:underline"> research@mythapharma.co.id </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- III. Media Sosial -->
+      <div class="mb-12">
+        <h2 class="text-2xl font-bold text-gray-800 mb-6">III. Media Sosial Resmi</h2>
+
+        <div class="bg-white p-8 rounded-3xl shadow-lg space-y-4">
+          <p><span class="font-semibold text-gray-800">LinkedIn:</span> <a href="#" class="text-green-700 hover:underline">https://mythapharma_linkedin.com</a></p>
+
+          <p><span class="font-semibold text-gray-800">Instagram:</span> <a href="#" class="text-green-700 hover:underline">mythapharma.instagram.com</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

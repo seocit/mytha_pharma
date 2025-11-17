@@ -1,0 +1,44 @@
+---
+import About from "../components/About.astro";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="Home">
+  <!-- Hero Section -->
+  <section class="w-full h-[100vh] bg-cover bg-center flex flex-col items-center justify-center relative" style="background-image: url('/images/herosection.jpg');">
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <!-- Hero Content -->
+    <div class="relative text-center flex flex-col items-center gap-6 px-4">
+      <h1 class="text-white text-4xl md:text-6xl font-bold drop-shadow-lg">Welcome to Mytha Pharma</h1>
+
+      <!-- CTA Button -->
+      <a href="#intro" class="px-6 py-3 bg-white text-green-700 font-semibold rounded-full shadow-lg
+               hover:bg-green-100 transition"> Show More </a>
+    </div>
+  </section>
+
+  <!-- Intro Section -->
+  <section id="intro" class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <!-- Title -->
+      <h2 class="text-4xl font-extrabold text-green-700 tracking-wide">MYTHA PHARMA</h2>
+      <div class="w-16 h-1 bg-green-500 mx-auto mt-3 mb-8 rounded-full"></div>
+
+      <!-- Subheadline -->
+      <p class="text-gray-500 text-lg mb-8">Filosofi yang lahir dari sains, alam, dan inovasi berkelanjutan.</p>
+
+      <!-- Content -->
+      <p class="text-gray-700 leading-relaxed text-justify text-sm sm:text-base md:text-lg">
+        MYTHA PHARMA menghadirkan filosofi mendalam dalam dunia farmasi modern, menggabungkan ilmu, alam, dan inovasi sebagai fondasi utamanya. Jejak DNA pada logo melambangkan komitmen terhadap penelitian ilmiah dan kemajuan bioteknologi,
+        sementara daun hijau mencerminkan harmonisasi alam sebagai sumber inspirasi terapi yang berkelanjutan. Kehadiran cawan dan ular menegaskan dedikasi pada nilai-nilai klasik farmasi—keselamatan, pengetahuan, dan integritas dalam
+        pengembangan obat. Dengan akar kuat dari lingkungan Indralaya dan semangat generasi Farmasi UNSRI 2022, MYTHA PHARMA berfokus pada inovasi produk steril dan non-steril yang aman, efektif, serta sesuai kebutuhan masyarakat modern.
+        Keseluruhan filosofi ini menegaskan visi MYTHA PHARMA untuk menghadirkan solusi kesehatan yang lebih maju, humanis, dan berpijak pada sains serta keberlanjutan.
+      </p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <About />
+</Layout>
